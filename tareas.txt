@@ -1,0 +1,2 @@
+Tareas Pendientes: 
+- Configurar el entorno
