@@ -1,1 +1,1 @@
-linea modificada desde rama
+Texto de la RAMA CONFLICTO
