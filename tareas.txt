@@ -1,3 +1,4 @@
 Tareas Pendientes: 
 - Configurar el entorno
 - Instalar Git y configuracion del entorno
+Añadiendo novedades en la nueva rama
